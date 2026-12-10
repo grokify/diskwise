@@ -5,7 +5,7 @@ go 1.26.5
 require (
 	github.com/grokify/mogo v0.75.0
 	github.com/invopop/jsonschema v0.14.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/spf13/cobra v1.10.2
 	github.com/xuri/excelize/v2 v2.11.1
 	modernc.org/sqlite v1.61.1
